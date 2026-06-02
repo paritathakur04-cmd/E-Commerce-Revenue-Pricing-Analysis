@@ -78,7 +78,7 @@ Includes slicers that allow users to filter and explore data dynamically based o
 
 ## Dashboard Preview
 
-![Dashboard Preview](Add_Your_Dashboard_Screenshot_Here)
+![Dashboard Preview](https://github.com/paritathakur04-cmd/E-Commerce-Revenue-Pricing-Analysis/blob/main/Screenshot%202026-06-01%20162512.png)
 
 ---
 
